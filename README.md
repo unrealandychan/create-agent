@@ -1,4 +1,4 @@
-# create-agent 🤖
+# create-openai-agent 🤖
 
 One-command bootstrap for [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) projects.
 
@@ -6,15 +6,15 @@ One-command bootstrap for [OpenAI Agents SDK](https://github.com/openai/openai-a
 
 ```bash
 # npx (no install needed)
-npx create-agent my-project
+npx create-openai-agent my-project
 
 # With agent type
-npx create-agent my-project --type single   # default — single agent + tools
-npx create-agent my-project --type multi    # multi-agent with handoffs
-npx create-agent my-project --type voice    # voice pipeline (STT → agent → TTS)
+npx create-openai-agent my-project --type single   # default — single agent + tools
+npx create-openai-agent my-project --type multi    # multi-agent with handoffs
+npx create-openai-agent my-project --type voice    # voice pipeline (STT → agent → TTS)
 
 # uvx (if you prefer Python toolchain)
-uvx create-agent my-project
+uvx create-openai-agent my-project
 ```
 
 ## What you get
